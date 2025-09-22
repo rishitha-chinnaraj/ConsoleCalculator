@@ -12,7 +12,3 @@ This project demonstrates **method overloading, exception handling, and console-
 - Input validation using **exception handling**
 - Handles **divide by zero** gracefully
 - Menu-driven, runs until user exits
-
----
-
-## 📂 Project Structure
